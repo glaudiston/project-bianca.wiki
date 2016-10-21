@@ -1,5 +1,8 @@
 Welcome to the project-bianca wiki!
 
+## Status
+### G+ public album
+https://photos.google.com/share/AF1QipP15tZh2nM7rUYMFsGejpqvJj_7SuhEpSHwtWu_9AWM2VFWmtNZDONcRDDZWCp5hw?key=X21jVTlJbXZSRUxBQ2x2Z1lVMFVDYlFUOFVaeXJ3
 
 ## Resources
 ### Base project:
